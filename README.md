@@ -11,7 +11,7 @@ It is not an information website. It asks one question at a time, builds a
 structured picture of the person's situation, and turns that into explained
 options, an ordered pathway, and a plan.
 
-**[CLAUDE.md](CLAUDE.md) is the governing product and engineering specification.**
+**[The product spec](docs/PRODUCT.md) is the governing product and engineering specification** ([CLAUDE.md](CLAUDE.md) holds the short version for coding agents).
 This README describes what has been built against it and why.
 
 ---
@@ -219,7 +219,7 @@ Three separate things, deliberately:
 - **Providers** ([content/providers](content/providers/index.ts)) are named
   organisations that say they do one or more of those jobs. Everything shown is what
   each organisation says about *itself*, cited to its own site as a `provider`
-  source. Under CLAUDE.md a provider site describes its own services and is never
+  source. Under the product spec a provider site describes its own services and is never
   authority for NDIS policy, so a test stops any provider being cited for a policy
   claim — pathway and funding content may cite `official` sources only.
 - **Funding routes** ([content/funding](content/funding/index.ts)) now carry
